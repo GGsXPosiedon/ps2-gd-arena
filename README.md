@@ -1,6 +1,6 @@
 # ps2-gd-arena
 
-Voice-first AI group discussion practice arena for Technical Hackathon Problem Statement 2.
+Voice-first AI group discussion practice arena for Technical Hackathon Problem Statement Sahur 2.
 
 **GD Arena**: practise a campus-placement group discussion (GD) out loud with 3–5 AI participants and an AI moderator, then get a report where every feedback point links to a quoted moment from your discussion.
 
