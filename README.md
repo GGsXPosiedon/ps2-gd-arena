@@ -2,7 +2,7 @@
 
 Voice-first AI group discussion practice arena for Technical Hackathon Problem Statement 2.
 
-**GD Arena**: Practise campus-placement group discussions out loud with 3–5 AI participants and an AI moderator.
+**GD Arena**: Practice campus-placement group discussions out loud with 3–5 AI participants and an AI moderator.
 Get a report where every feedback point links directly to a quoted moment from your discussion.
 
 
